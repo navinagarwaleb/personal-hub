@@ -47,5 +47,32 @@ window.HUB_DATA = {
       url: "https://www.etsy.com/shop/Astorylab",
       tags: ["shop", "books", "business"]
     },
+    {
+      service: "Wavespeed",
+      email: "navin.agarwal.eb@gmail.com",
+      username: "",
+      purpose: "AI media generation API (image, video, audio)",
+      projects: [],
+      url: "https://wavespeed.ai",
+      tags: ["ai", "api", "media"]
+    },
+    {
+      service: "OpenRouter",
+      email: "navin.agarwal.eb@gmail.com",
+      username: "",
+      purpose: "LLM API access — Hermes models (DeepSeek, etc.)",
+      projects: [],
+      url: "https://openrouter.ai",
+      tags: ["ai", "api", "llm"]
+    },
+    {
+      service: "OpenAI (for Text to Speech)",
+      email: "navin.agarwal.eb@gmail.com",
+      username: "",
+      purpose: "Text to speech voice generation",
+      projects: [],
+      url: "https://platform.openai.com",
+      tags: ["ai", "api", "tts"]
+    },
   ]
 };
