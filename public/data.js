@@ -48,6 +48,15 @@ window.HUB_DATA = {
       tags: ["shop", "books", "business"]
     },
     {
+      service: "Figma",
+      email: "astorylab2@gmail.com",
+      username: "",
+      purpose: "Design — A Story Lab book covers & layouts",
+      projects: [],
+      url: "https://www.figma.com",
+      tags: ["design", "books", "business"]
+    },
+    {
       service: "Wavespeed",
       email: "navin.agarwal.eb@gmail.com",
       username: "",
