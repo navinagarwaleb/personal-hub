@@ -57,6 +57,15 @@ window.HUB_DATA = {
       tags: ["design", "books", "business"]
     },
     {
+      service: "Gelato",
+      email: "astorylab2@gmail.com",
+      username: "",
+      purpose: "Print on demand — A Story Lab book printing & fulfillment",
+      projects: [],
+      url: "https://dashboard.gelato.com",
+      tags: ["print", "pod", "books", "business"]
+    },
+    {
       service: "Wavespeed",
       email: "navin.agarwal.eb@gmail.com",
       username: "",
